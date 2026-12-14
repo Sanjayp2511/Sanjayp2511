@@ -1,6 +1,6 @@
 # Sanjay P
 
-BCA graduate (2026) from Tenkasi, Tamil Nadu. I build data and ML projects in Python, and I design the interfaces around them.
+BCA graduate (2026) from Tirunelveli, Tamil Nadu. I build data and ML projects in Python, and I design the interfaces around them.
 
 **Tools:** Python · Pandas · NumPy · scikit-learn · Matplotlib · Seaborn · Streamlit
 **Design:** Photoshop · After Effects · Premiere Pro
